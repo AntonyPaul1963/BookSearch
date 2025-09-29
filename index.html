@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Search App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header & Navbar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Book Search</h1>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="categories.html">Categories</a></li>
+      </ul>
+      <button id="darkModeToggle">🌙 Dark Mode</button>
+
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Search Form -->
+    <section class="search-section">
+      <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Search books by title or author">
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <!-- Book Results -->
+    <section class="results-container">
+      <!-- Demo books (3 fixed) -->
+      <article class="card">
+        <img src="https://covers.openlibrary.org/b/id/240727-M.jpg" alt="Pride and Prejudice">
+        <h3>Pride and Prejudice</h3>
+        <p>Author: Jane Austen</p>
+      </article>
+
+      <article class="card">
+        <img src="https://covers.openlibrary.org/b/id/10523355-M.jpg" alt="1984">
+        <h3>1984</h3>
+        <p>Author: George Orwell</p>
+      </article>
+
+      <article class="card">
+        <img src="https://covers.openlibrary.org/b/id/8225631-M.jpg" alt="The Great Gatsby">
+        <h3>The Great Gatsby</h3>
+        <p>Author: F. Scott Fitzgerald</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Book Search App</p>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html>
